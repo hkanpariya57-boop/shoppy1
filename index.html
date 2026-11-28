@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harnish | Portfolio</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+nav{position:sticky;top:0;background:var(--bg);display:flex;flex-wrap:wrap;gap:20px;justify-content:center;padding:14px 16px;border-bottom:1px solid var(--card)}
+a{color:var(--accent);text-decoration:none}
+section{max-width:900px;margin:auto;padding:64px 16px}
+h1{font-size:clamp(2rem,8vw,3.5rem);line-height:1.2}
+h2{margin-bottom:20px;color:var(--accent)}
+p{color:var(--muted)}
+.btn{display:inline-block;margin-top:24px;padding:10px 22px;background:var(--accent);color:var(--bg);border-radius:8px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);padding:20px;border-radius:12px}
+ul{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+li{background:var(--card);padding:6px 16px;border-radius:99px}
+footer{text-align:center;padding:24px 16px;color:var(--muted)}
+</style>
+</head>
+<body>
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<section>
+  <h1>Hello, I'm Harnish</h1>
+  <p>Graphic Designer &amp; Video Editor</p>
+  <a class="btn" href="#projects">View My Work</a>
+</section>
+<section id="about"><h2>About Me</h2><p>I'm Harnish, a graphic designer and video editor. I have completed my 12th standard.</p></section>
+<section id="skills"><h2>Skills</h2><ul><li>Graphic Design</li><li>Video Editing</li></ul></section>
+<section id="projects"><h2>Projects</h2><div class="grid">
+  <div class="card"><h3>Shoppy1</h3><p><a href="https://github.com/hkanpariya57-boop/shoppy1">View on GitHub</a></p></div>
+</div></section>
+<section id="contact"><h2>Contact</h2><p>GitHub: <a href="https://github.com/hkanpariya57-boop">hkanpariya57-boop</a></p></section>
+<footer>© 2026 Harnish</footer>
+</body>
+</html>
